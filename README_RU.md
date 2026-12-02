@@ -11,6 +11,8 @@
 | depends | [bdb][] |
 | license | MIT |
 
+Даёт каждому адаптеру Windows постоянное имя в стиле Linux: `eth0` для Ethernet, `wlan0` для Wi-Fi, `tap0`, `bnep0` для Bluetooth, `p2p0` для Wi-Fi Direct. Имена хранятся для каждой машины в `.ini\banix.db`, поэтому `ifconfig`, `ip` и `iwconfig` видят одни и те же. Как команда, `ifname [-a]` выводит их.
+
 Пакет [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin) — Unix-подобного окружения для Windows на batch.
 
 ## Установка
@@ -21,7 +23,7 @@ batget install ifname
 
 ## Состояние
 
-Код переносится сюда из banix. Релиза пока нет.
+Работает. Код следует второму соглашению о вызове banix; вывод и коды выхода совпадают с первой версией.
 
 ## Лицензия
 

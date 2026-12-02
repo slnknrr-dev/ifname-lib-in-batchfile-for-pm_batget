@@ -11,6 +11,8 @@ Stable Linux-style interface names for Windows adapters: eth0, wlan0, tap0, bnep
 | depends | [bdb][] |
 | license | MIT |
 
+Gives every Windows adapter a Linux-style name that does not change: `eth0` for Ethernet, `wlan0` for Wi-Fi, `tap0`, `bnep0` for Bluetooth, `p2p0` for Wi-Fi Direct. The names are kept per machine in `.ini\banix.db`, so `ifconfig`, `ip` and `iwconfig` agree on them. As a command, `ifname [-a]` lists them.
+
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 
 ## Install
@@ -21,7 +23,7 @@ batget install ifname
 
 ## Status
 
-The code is being moved here from banix. No release yet.
+Works. The code follows the second banix calling convention; output and exit codes match the first version.
 
 ## License
 
